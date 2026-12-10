@@ -1,7 +1,7 @@
 # ---------- Difficulty levels for the Alpha-Beta AI ----------
 # Maps level names to search depths and builds the matching AI.
 
-from AlphaBeta import AlphaBeta
+from AlphaBeta import AlphaBetaAI
 
 # Ordered from easiest to hardest.
 LEVELS = {
@@ -28,7 +28,7 @@ def depth_for(level):
 def make_ai(level, seed=None):
     # Build an AlphaBeta for the given level name.
     name = _normalize(level)
-    ai = AlphaBeta(depth=LEVELS[name], seed=seed)
+    ai = AlphaBetaAI(depth=LEVELS[name], seed=seed)
     ai.name = f"{name.capitalize()} (depth {LEVELS[name]})"
     return ai
 
