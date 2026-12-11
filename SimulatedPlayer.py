@@ -1,11 +1,3 @@
-# ---------- Simulated human players ----------
-# Stand-ins for a human of a given skill, used to demonstrate and evaluate the
-# adaptive difficulty system without needing a person to play dozens of games.
-#
-# A simulated player searches with Alpha-Beta at a fixed depth, but on each move
-# it "blunders" (plays a random legal move) with probability `blunder_rate`.
-#   weak player   = shallow depth + many blunders
-#   strong player = deep search + no blunders
 
 import random
 

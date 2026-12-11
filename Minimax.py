@@ -1,17 +1,3 @@
-# ---------- Minimax AI for Connect 4 ----------
-# Plain Minimax (no pruning). It looks `depth` moves ahead, assuming the
-# opponent always plays the move that is worst for us, and picks the column
-# with the best guaranteed score.
-#
-# Scoring:
-#   - win/loss        -> +/-(WIN_SCORE + remaining depth), so the AI prefers
-#                        winning sooner and losing later
-#   - draw (full)     -> 0
-#   - depth exhausted -> Heuristic.evaluate()
-#
-# Measurements for the Week 4 experiments (reset on every choose_move):
-#   nodes_explored  - number of positions visited in the last search
-#   last_move_time  - seconds the last search took
 
 import random
 import time

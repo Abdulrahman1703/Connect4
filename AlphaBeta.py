@@ -1,20 +1,3 @@
-# ---------- Minimax with Alpha-Beta Pruning for Connect 4 ----------
-# Same search and scoring as Minimax_AI.MinimaxAI, but it skips branches that
-# cannot change the final decision:
-#   alpha = best score the maximizing side is already guaranteed
-#   beta  = best score the minimizing side is already guaranteed
-#   when alpha >= beta the remaining moves in that branch are cut off.
-#
-# At every depth it picks the same move as plain Minimax (same score ties,
-# same random choice for the same seed) while exploring far fewer nodes.
-#
-# Move ordering: searching the centre columns first ([3, 2, 4, 1, 5, 0, 6])
-# finds strong moves early, which causes many more cutoffs. It can be switched
-# off (move_ordering=False) so the report can compare pruning with and without it.
-#
-# Measurements for the Week 4 experiments (reset on every choose_move):
-#   nodes_explored  - number of positions visited in the last search
-#   last_move_time  - seconds the last search took
 
 import random
 import time

@@ -1,21 +1,3 @@
-# ---------- Adaptive-difficulty AI (results-based policy) ----------
-# Wraps an AlphaBetaAI and changes its search depth between games based on how
-# the human player has been doing:
-#
-#   player wins  -> the AI gets harder  (one level up)
-#   player loses -> the AI gets easier  (one level down)
-#   draw         -> level stays the same
-#
-# NOTE: update() takes the result from the PLAYER's point of view, because the
-# goal is to match the AI to the player. update_from_winner() converts a board
-# winner into that for you.
-#
-# streak_needed: how many results in a row (all wins, or all losses) are needed
-# before the level changes. 1 = change after every decisive game; 2 = a win must
-# be followed by another win. A draw or the opposite result resets the streak.
-#
-# It has the same interface as the other AIs (choose_move, nodes_explored,
-# last_move_time), so play_game and the experiment code work unchanged.
 
 from Difficulty import LEVEL_ORDER, depth_for, make_ai, harder, easier
 

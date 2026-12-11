@@ -1,14 +1,4 @@
-# Play Connect 4 in the terminal: python Main.py
-#
-# Modes:
-#   1. Human vs AI        - Random, Minimax, Alpha-Beta, Easy/Medium/Hard, or Adaptive
-#   2. AI vs AI           - watch two AIs play each other
-#   3. Adaptive demo      - the adaptive AI plays several games against a simulated
-#                           player and you watch its difficulty level change
-#
-# In a game: type a column number, 'r' to resign (counts as a loss), 'q' to quit.
-# The Adaptive AI gets harder when you win and easier when you lose (or resign).
-# Optionally prints the heuristic score after every move (from X's point of view).
+
 from Board import Board, COLS, P1, P2
 from game import play_game
 from Heuristic import evaluate

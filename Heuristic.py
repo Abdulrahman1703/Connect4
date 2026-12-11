@@ -1,18 +1,3 @@
-# ---------- Heuristic evaluation for Connect 4 ----------
-# evaluate(board, player) scores a position from `player`'s point of view:
-#   positive = good for `player`, negative = good for the opponent.
-#
-# Three factors (from the project proposal):
-#   1. Centre-column control  - pieces in the middle column take part in more
-#                               possible fours, so they get a bonus.
-#   2. Connected pieces       - every window of 4 cells is scored by how many
-#                               pieces each side has in it (windows containing
-#                               both colours are dead and score 0).
-#   3. Potential winning moves - a window with 3 pieces + 1 empty is one move
-#                               from winning, so it is weighted most heavily.
-#
-# The score is symmetric: evaluate(b, P1) == -evaluate(b, P2).
-# All weights are constants so they are easy to tune in experiments.
 
 from Board import ROWS, COLS, CONNECT, EMPTY, P1, P2
 
